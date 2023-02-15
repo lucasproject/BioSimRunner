@@ -1,0 +1,7 @@
+{
+  "name": "BioSimRunner",
+  "type": "solo-bio-tool",
+  "author": "lucasproject",
+  "startDate": "2023-02-01T04:00:04",
+  "notes": "Tracking energy, survival, and trait drift from small generational sims."
+}
